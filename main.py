@@ -55,6 +55,5 @@ def main() -> None:
     print("\nProgram ending.")
     return None
 
-
 if __name__ == "__main__":
     main()
